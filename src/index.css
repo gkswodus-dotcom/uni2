@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-bagel: "Bagel Fat One", system-ui, sans-serif;
+}
